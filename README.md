@@ -4,7 +4,9 @@
 
 Windows向けの、軽快なPDF・Markdown・テキスト・表・HTMLビューワです。
 
-**[LightViewR v0.3.15 をダウンロード](https://github.com/mezon-web/LightViewR-Releases/releases/tag/v0.3.15)**
+**[最新版をダウンロード（v0.3.15・Windows x64・ZIP）](https://github.com/mezon-web/LightViewR-Releases/releases/download/v0.3.15/LightViewR-v0.3.15.zip)**
+
+[更新内容](https://github.com/mezon-web/LightViewR-Releases/releases/tag/v0.3.15) · [過去バージョン](https://github.com/mezon-web/LightViewR-Releases/releases)
 
 v0.3.9からアプリ名とEXE名をLightViewRに統一しました。過去のリリースと添付ZIPは当時の名前で残しています。
 
@@ -24,7 +26,7 @@ v0.3.15ではテーマ切り替えの左に「プロパティ」を追加しま�
 
 ## はじめに
 
-1. 正式版のリリースページの **Assets** から `LightViewR-v0.3.15.zip` をダウンロードします。
+1. 上の「最新版をダウンロード」から `LightViewR-v0.3.15.zip` をダウンロードします。
 2. ZIPを展開し、`LightViewR-v0.3.15` フォルダ内の **LightViewR.exe** を起動します。
 3. 「開く」またはファイルのドラッグ＆ドロップで文書を開きます。
 
@@ -91,3 +93,5 @@ Windows 11 x64向けです。Windows 10実機では未確認です。追記読�
 このリポジトリは配布版と利用者向け文書を管理します。第三者ソフトウェアのライセンスは配布ZIP内の `_support/licenses` フォルダに同梱しています。
 
 リリースに自動表示される「Source code」は、この配布リポジトリの説明書・画像のアーカイブです。アプリ本体は、上記の正式版ZIPから入手してください。
+
+<!-- 配布案内の更新手順: 実行用Assetは版番号付きのため、次回リリース公開時にREADMEの版番号・直リンク・展開先名を新しいAssetに合わせて更新する。更新内容・過去バージョンへのリンクを残し、匿名のHEADリクエスト等で直リンクの到達先を確認する。GitHub Actionsは使用しない。 -->
