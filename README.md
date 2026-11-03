@@ -4,9 +4,9 @@
 
 Windows向けの、軽快なPDF・Markdown・テキスト・表・HTMLビューワです。
 
-**[最新版をダウンロード（v0.3.15・Windows x64・ZIP）](https://github.com/mezon-web/LightViewR-Releases/releases/download/v0.3.15/LightViewR-v0.3.15.zip)**
+**[最新版をダウンロード（v0.3.16・Windows x64・ZIP）](https://github.com/mezon-web/LightViewR-Releases/releases/download/v0.3.16/LightViewR-v0.3.16.zip)**
 
-[更新内容](https://github.com/mezon-web/LightViewR-Releases/releases/tag/v0.3.15) · [過去バージョン](https://github.com/mezon-web/LightViewR-Releases/releases)
+[更新内容](https://github.com/mezon-web/LightViewR-Releases/releases/tag/v0.3.16) · [過去バージョン](https://github.com/mezon-web/LightViewR-Releases/releases)
 
 v0.3.9からアプリ名とEXE名をLightViewRに統一しました。過去のリリースと添付ZIPは当時の名前で残しています。
 
@@ -22,16 +22,18 @@ v0.3.14ではページ番号・倍率・検索欄などの選択文字が見え�
 
 v0.3.15ではテーマ切り替えの左に「プロパティ」を追加しました。PDFのファイル情報・ページ数・現在ページのサイズ・タイトル・作成者・日時などを閲覧専用で確認できます。XMPにだけ記録されたメタデータには未対応です。
 
+v0.3.16では範囲OCRを削除しました。「OCR」で現在のページを認識できます。
+
 設定・履歴・読書位置は、起動後にEXE横へ作成される `UserData` に保存します。[長いPDFの表示例](assets/scrollbar-0.3.4.png)も確認できます。
 
 ## はじめに
 
-1. 上の「最新版をダウンロード」から `LightViewR-v0.3.15.zip` をダウンロードします。
-2. ZIPを展開し、`LightViewR-v0.3.15` フォルダ内の **LightViewR.exe** を起動します。
+1. 上の「最新版をダウンロード」から `LightViewR-v0.3.16.zip` をダウンロードします。
+2. ZIPを展開し、`LightViewR-v0.3.16` フォルダ内の **LightViewR.exe** を起動します。
 3. 「開く」またはファイルのドラッグ＆ドロップで文書を開きます。
 
 インストーラーはありません。フォルダごと保存して使うポータブル版です。
-展開した `LightViewR-v0.3.15` フォルダの **LightViewR.exe** を起動し、補助フォルダ **_support** はEXEと一緒に保存してください。起動後に個人設定用の **UserData** が作成されます。
+展開した `LightViewR-v0.3.16` フォルダの **LightViewR.exe** を起動し、補助フォルダ **_support** はEXEと一緒に保存してください。起動後に個人設定用の **UserData** が作成されます。
 使い方は右端の **「？」／F1** または [操作説明](docs/操作説明.md) で確認できます。
 
 ## 必要な実行環境
