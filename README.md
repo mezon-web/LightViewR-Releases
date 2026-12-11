@@ -4,9 +4,13 @@
 
 Windows向けの、軽快なPDF・Markdown・テキスト・表・HTMLビューワです。
 
-**[最新版をダウンロード（v0.3.17・Windows x64・ZIP）](https://github.com/mezon-web/LightViewR-Releases/releases/download/v0.3.17/LightViewR-v0.3.17.zip)**
+開発・発行　Mezon-R　© 2026 Mezon-R
 
-[更新内容](https://github.com/mezon-web/LightViewR-Releases/releases/tag/v0.3.17) · [過去バージョン](https://github.com/mezon-web/LightViewR-Releases/releases)
+**[最新版をダウンロード（v0.3.18・Windows x64・ZIP）](https://github.com/mezon-web/LightViewR-Releases/releases/download/v0.3.18/LightViewR-v0.3.18.zip)**
+
+[SHA-256](https://github.com/mezon-web/LightViewR-Releases/releases/download/v0.3.18/LightViewR-v0.3.18.zip.sha256) · [更新内容](https://github.com/mezon-web/LightViewR-Releases/releases/tag/v0.3.18) · [過去バージョン](https://github.com/mezon-web/LightViewR-Releases/releases)
+
+v0.3.18では、右上の「？」または F1 で開くヘルプに「このアプリについて」タブを追加しました。アプリのバージョンとクレジットを確認できます。[検証結果](docs/verification/v0.3.18.md)
 
 v0.3.9からアプリ名とEXE名をLightViewRに統一しました。過去のリリースと添付ZIPは当時の名前で残しています。
 
@@ -30,12 +34,12 @@ v0.3.17では大きいテキスト・CSV/TSVの検索を高速化し、検索中
 
 ## はじめに
 
-1. 上の「最新版をダウンロード」から `LightViewR-v0.3.17.zip` をダウンロードします。
-2. ZIPを展開し、`LightViewR-v0.3.17` フォルダ内の **LightViewR.exe** を起動します。
+1. 上の「最新版をダウンロード」から `LightViewR-v0.3.18.zip` をダウンロードします。
+2. ZIPを展開し、`LightViewR-v0.3.18` フォルダ内の **LightViewR.exe** を起動します。
 3. 「開く」またはファイルのドラッグ＆ドロップで文書を開きます。
 
 インストーラーはありません。フォルダごと保存して使うポータブル版です。
-展開した `LightViewR-v0.3.17` フォルダの **LightViewR.exe** を起動し、補助フォルダ **_support** はEXEと一緒に保存してください。起動後に個人設定用の **UserData** が作成されます。
+展開した `LightViewR-v0.3.18` フォルダの **LightViewR.exe** を起動し、補助フォルダ **_support** はEXEと一緒に保存してください。起動後に個人設定用の **UserData** が作成されます。
 使い方は右端の **「？」／F1** または [操作説明](docs/操作説明.md) で確認できます。
 
 ## 必要な実行環境
@@ -84,7 +88,7 @@ Markdown・HTMLの埋め込みスクリプトを実行せず、外部画像を�
 
 ![PDF表示例](assets/viewer.png)
 
-![アプリ内ヘルプ](assets/help.png)
+![アプリ内ヘルプ（旧版の表示例）](assets/help.png)
 
 ## 更新と確認
 
