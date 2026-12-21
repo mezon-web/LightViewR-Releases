@@ -12,7 +12,7 @@ Windows 10実機では未検証です。[.NET 10 Desktop Runtime x64](https://do
 
 ![左のサムネイルと、回転した4ページ目を全体表示する例](assets/pdf-single-0.3.19.png)
 
-## はじめに
+## 起動方法
 
 1. ZIPを新しいフォルダーにすべて展開し、`LightViewR-v0.3.19` 内の `LightViewR.exe` を起動します。
 2. 「開く」またはドラッグ＆ドロップで文書を開きます。
