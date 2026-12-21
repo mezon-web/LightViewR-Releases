@@ -6,20 +6,20 @@ Windows向けの、軽快なPDF・Markdown・テキスト・表・HTMLビュー�
 
 開発・発行　Mezon-R　© 2026 Mezon-R
 
-**[最新版をダウンロード（v0.3.18・Windows x64・ZIP）](https://github.com/mezon-web/LightViewR-Releases/releases/download/v0.3.18/LightViewR-v0.3.18.zip)**
+**[最新版をダウンロード（v0.3.19・Windows x64・ZIP）](https://github.com/mezon-web/LightViewR-Releases/releases/download/v0.3.19/LightViewR-v0.3.19.zip)**
 
-[SHA-256](https://github.com/mezon-web/LightViewR-Releases/releases/download/v0.3.18/LightViewR-v0.3.18.zip.sha256) · [更新内容](https://github.com/mezon-web/LightViewR-Releases/releases/tag/v0.3.18) · [変更履歴](CHANGELOG.md) · [過去のリリース](https://github.com/mezon-web/LightViewR-Releases/releases)
+[SHA-256](https://github.com/mezon-web/LightViewR-Releases/releases/download/v0.3.19/LightViewR-v0.3.19.zip.sha256) · [更新内容](https://github.com/mezon-web/LightViewR-Releases/releases/tag/v0.3.19) · [変更履歴](CHANGELOG.md) · [過去のリリース](https://github.com/mezon-web/LightViewR-Releases/releases)
 
 設定・履歴・読書位置は、起動後にEXE横へ作成される `UserData` に保存します。[長いPDFの表示例](assets/scrollbar-0.3.4.png)も確認できます。
 
 ## はじめに
 
-1. 上の「最新版をダウンロード」から `LightViewR-v0.3.18.zip` をダウンロードします。
-2. ZIPを展開し、`LightViewR-v0.3.18` フォルダ内の **LightViewR.exe** を起動します。
+1. 上の「最新版をダウンロード」から `LightViewR-v0.3.19.zip` をダウンロードします。
+2. ZIPを展開し、`LightViewR-v0.3.19` フォルダ内の **LightViewR.exe** を起動します。
 3. 「開く」またはファイルのドラッグ＆ドロップで文書を開きます。
 
 インストーラーはありません。フォルダごと保存して使うポータブル版です。
-展開した `LightViewR-v0.3.18` フォルダの **LightViewR.exe** を起動し、補助フォルダ **_support** はEXEと一緒に保存してください。起動後に個人設定用の **UserData** が作成されます。
+展開した `LightViewR-v0.3.19` フォルダの **LightViewR.exe** を起動し、補助フォルダ **_support** はEXEと一緒に保存してください。起動後に個人設定用の **UserData** が作成されます。
 使い方は右端の **「？」／F1** または [操作説明](docs/操作説明.md) で確認できます。
 
 ## 必要な実行環境
@@ -33,7 +33,7 @@ Windows向けの、軽快なPDF・Markdown・テキスト・表・HTMLビュー�
 
 | 形式 | 主な機能 |
 | --- | --- |
-| PDF | 連続スクロール、ページ移動、文字選択・コピー、検索、しおり目次、文書内リンク、ドキュメントプロパティ |
+| PDF | 単ページ・連続表示、サムネイル、ページ移動、文字選択・コピー、検索、しおり目次、文書内リンク、ドキュメントプロパティ |
 | Markdown | 表、コードの色分け・コピー、ローカル画像、Mermaid、数式、見出し目次 |
 | TXT・LOG | 行番号、検索・コピー、大きな文書の仮想化表示、LOGの追記追従 |
 | CSV・TSV | 表表示、見出し固定、列幅変更、全セル検索、セルコピー、絞り込み・並べ替え |
@@ -49,6 +49,16 @@ Windows向けの、軽快なPDF・Markdown・テキスト・表・HTMLビュー�
 右上の太陽／月でライト／ダークを切り替えられます。設定は再起動後も復元し、PDFの紙面は元の色を保ちます。
 
 Markdown・HTMLの埋め込みスクリプトを実行せず、外部画像を自動取得しません。閲覧専用です。
+
+## PDFを1ページずつ読む
+
+**「単ページ」** を押すと、今のページ全体が画面に収まります。ホイールで前後のページに移動できます。拡大中はページ内をスクロールし、端でもう一度回すとページが切り替わります。もう一度「単ページ」を押すと、今のページのまま、以前の倍率で連続表示に戻ります。
+
+**「サムネイル」** はどちらの表示モードでも使えます。一覧だけをスクロールして目的のページを探し、クリックすると本文が移動します。左パネルには目次と検索結果のタブもあります。検索を閉じると、検索前のタブや開閉状態に戻ります。
+
+表示モードとサムネイルの開閉は、次に開くPDFにも引き継がれます。
+
+![左のサムネイルと、回転した4ページ目を全体表示する例](assets/pdf-single-0.3.19.png)
 
 ## 画面
 
@@ -77,7 +87,7 @@ Markdown・HTMLの埋め込みスクリプトを実行せず、外部画像を�
 
 Windows 11 x64向けです。Windows 10実機では未確認です。追記読込や大きな文書の初回表示は、全体照合とCSVの構造検査により時間がかかる場合があります。大きな文書の一時保持には元ファイル相当のディスク空きが必要です。
 
-[検証結果](docs/verification/v0.3.18.md) · [第三者ソフトウェアの表記](THIRD-PARTY-NOTICES.md)
+[検証結果](docs/verification/v0.3.19.md) · [第三者ソフトウェアの表記](THIRD-PARTY-NOTICES.md)
 
 このリポジトリは配布版と利用者向け文書を管理します。第三者ソフトウェアのライセンスは配布ZIP内の `_support/licenses` フォルダに同梱しています。
 
