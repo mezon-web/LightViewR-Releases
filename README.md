@@ -1,12 +1,12 @@
 <img src="assets/LightViewR.png" width="64" alt="LightViewR アイコン">
 
-# LightViewR
+# LightViewR　<sub><sup>[👏 Web拍手を送る](https://script.google.com/macros/s/AKfycbwu87NOfI1D063CgzvcfWmPQ9T2pOKdOXh_JVX5nop_zGRQxTA-IVnkT5i3uCxl1rCQSg/exec?app=TGlnaHRWaWV3Ug)</sup></sub>
 
 PDF・Markdown・テキスト・表・HTMLを軽快に開き、検索やページ移動ができるWindows向けビューアです。
 
 **[本体をダウンロード](https://github.com/mezon-web/LightViewR-Releases/releases/download/v0.3.19/LightViewR-v0.3.19.zip)**　｜　v0.3.19・Windows 11 x64・ZIP・約8.6 MB
 
-[操作ガイド](docs/操作説明.md)　｜　[検証結果](docs/verification/v0.3.19.md)　｜　[更新内容](https://github.com/mezon-web/LightViewR-Releases/releases/tag/v0.3.19)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/LightViewR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/LightViewR-Releases/releases/download/v0.3.19/LightViewR-v0.3.19.zip.sha256)
+<sup>[操作ガイド](docs/操作説明.md)　｜　[検証結果](docs/verification/v0.3.19.md)　｜　[更新内容](https://github.com/mezon-web/LightViewR-Releases/releases/tag/v0.3.19)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/LightViewR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/LightViewR-Releases/releases/download/v0.3.19/LightViewR-v0.3.19.zip.sha256)</sup>
 
 Windows 10実機では未検証です。[.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) が必要です。Markdown・HTMLを使う場合は[必要な実行環境](#必要な実行環境)もご確認ください。
 
