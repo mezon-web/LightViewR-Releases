@@ -4,23 +4,23 @@
 
 PDF・Markdown・テキスト・表・HTMLを軽快に開き、検索やページ移動ができるWindows向けビューアです。
 
-**[本体をダウンロード](https://github.com/mezon-web/LightViewR-Releases/releases/download/v0.3.23/LightViewR-v0.3.23.zip)**　｜　v0.3.23・Windows 11 x64・ZIP・約8.7 MB
+**[本体をダウンロード](https://github.com/mezon-web/LightViewR-Releases/releases/download/v0.3.24/LightViewR-v0.3.24.zip)**　｜　v0.3.24・Windows 11 x64・ZIP・約8.7 MB
 
-<sup>[操作ガイド](docs/操作説明.md)　｜　[検証結果](docs/verification/v0.3.23.md)　｜　[更新内容](https://github.com/mezon-web/LightViewR-Releases/releases/tag/v0.3.23)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/LightViewR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/LightViewR-Releases/releases/download/v0.3.23/LightViewR-v0.3.23.zip.sha256)</sup>
+<sup>[操作ガイド](docs/操作説明.md)　｜　[検証結果](docs/verification/v0.3.24.md)　｜　[更新内容](https://github.com/mezon-web/LightViewR-Releases/releases/tag/v0.3.24)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/LightViewR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/LightViewR-Releases/releases/download/v0.3.24/LightViewR-v0.3.24.zip.sha256)</sup>
 
 Windows 10実機では未検証です。[.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) が必要です。Markdown・HTMLを使う場合は[必要な実行環境](#必要な実行環境)もご確認ください。
 
-## v0.3.23 の主な変更
+## v0.3.24 の主な変更
 
-- **PDFを開く**　ファイルを直接開くときに、ウィンドウの準備とPDFの読み込みを同時に進めます。前回の読書位置を取得できたときは、そのページから描画を始めます。
-- **図や文字を拡大する**　最初の操作から新しい倍率で描画を始めます。続けて拡大・縮小するときは、手元にある画像で途中の表示を補います。
-- **ページの多い資料を読む**　用紙サイズが混在するPDFの位置計算を軽くし、高解像度のスキャン画像を含むページをメモリに残す枚数を調整しました。
+- **読みたい位置に戻る**　PDFのスクロール中にホイールを逆に回すと、今の位置からすぐに逆方向へ動き始めます。
+- **拡大したまま読む**　連続表示や、拡大した単ページ・見開きで、スクロールの途中に動きが途切れにくくなりました。
+- **長い資料を読む**　スクロールバーのつまみがほとんど動かないときに、画面更新の処理を減らしました。
 
 ![右開きの見開きで、右に4ページ目、左に5ページ目を表示した例](assets/spread-right-0.3.22.png)
 
 ## 起動方法
 
-1. ZIPを新しいフォルダーにすべて展開し、`LightViewR-v0.3.23` 内の `LightViewR.exe` を起動します。
+1. ZIPを新しいフォルダーにすべて展開し、`LightViewR-v0.3.24` 内の `LightViewR.exe` を起動します。
 2. 「開く」またはドラッグ＆ドロップで文書を開きます。
 
 インストーラー不要のポータブル版です。補助フォルダー `_support` はEXEと一緒に保存してください。設定の保存には展開先への書き込み権限が必要です。
@@ -113,7 +113,7 @@ Markdown・HTMLの埋め込みスクリプトを実行せず、外部画像を�
 
 追記読込や大きな文書の初回表示は、全体照合とCSVの構造検査により時間がかかる場合があります。大きな文書の一時保持には元ファイル相当のディスク空きが必要です。
 
-[検証結果](docs/verification/v0.3.23.md) · [第三者ソフトウェアの表記](THIRD-PARTY-NOTICES.md)
+[検証結果](docs/verification/v0.3.24.md) · [第三者ソフトウェアの表記](THIRD-PARTY-NOTICES.md)
 
 このリポジトリは配布版と利用者向け文書を管理します。第三者ソフトウェアのライセンスは配布ZIP内の `_support/licenses` フォルダーに同梱しています。
 
