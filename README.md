@@ -4,24 +4,23 @@
 
 PDF・Markdown・テキスト・表・HTMLを軽快に開き、検索やページ移動ができるWindows向けビューアです。
 
-**[本体をダウンロード](https://github.com/mezon-web/LightViewR-Releases/releases/download/v0.3.22/LightViewR-v0.3.22.zip)**　｜　v0.3.22・Windows 11 x64・ZIP・約8.7 MB
+**[本体をダウンロード](https://github.com/mezon-web/LightViewR-Releases/releases/download/v0.3.23/LightViewR-v0.3.23.zip)**　｜　v0.3.23・Windows 11 x64・ZIP・約8.7 MB
 
-<sup>[操作ガイド](docs/操作説明.md)　｜　[検証結果](docs/verification/v0.3.22.md)　｜　[更新内容](https://github.com/mezon-web/LightViewR-Releases/releases/tag/v0.3.22)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/LightViewR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/LightViewR-Releases/releases/download/v0.3.22/LightViewR-v0.3.22.zip.sha256)</sup>
+<sup>[操作ガイド](docs/操作説明.md)　｜　[検証結果](docs/verification/v0.3.23.md)　｜　[更新内容](https://github.com/mezon-web/LightViewR-Releases/releases/tag/v0.3.23)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/LightViewR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/LightViewR-Releases/releases/download/v0.3.23/LightViewR-v0.3.23.zip.sha256)</sup>
 
 Windows 10実機では未検証です。[.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) が必要です。Markdown・HTMLを使う場合は[必要な実行環境](#必要な実行環境)もご確認ください。
 
-## v0.3.22 の主な変更
+## v0.3.23 の主な変更
 
-- **PDFを見開きで読む**　「見開き設定」で右開き・左開きを選び、表紙だけを1ページで表示できます。
-- **PDFを更新する**　外部で保存したらF5で読み直せます。保存途中で新しいファイルが開けなければ、前のPDFを引き続き読めます。
-- **選んだ言葉を探す**　本文の短い文字列を選んでCtrl+Fを押すと検索欄に入ります。「Aa」で英字の大小を区別でき、一覧で前後の文章を確認できます。
-- **セルを最後まで読む**　CSV・TSVのセルをダブルクリックすると、改行を含む長い値を表の下で確認し、全文をコピーできます。
+- **PDFを開く**　ファイルを直接開くときに、ウィンドウの準備とPDFの読み込みを同時に進めます。前回の読書位置を取得できたときは、そのページから描画を始めます。
+- **図や文字を拡大する**　最初の操作から新しい倍率で描画を始めます。続けて拡大・縮小するときは、手元にある画像で途中の表示を補います。
+- **ページの多い資料を読む**　用紙サイズが混在するPDFの位置計算を軽くし、高解像度のスキャン画像を含むページをメモリに残す枚数を調整しました。
 
 ![右開きの見開きで、右に4ページ目、左に5ページ目を表示した例](assets/spread-right-0.3.22.png)
 
 ## 起動方法
 
-1. ZIPを新しいフォルダーにすべて展開し、`LightViewR-v0.3.22` 内の `LightViewR.exe` を起動します。
+1. ZIPを新しいフォルダーにすべて展開し、`LightViewR-v0.3.23` 内の `LightViewR.exe` を起動します。
 2. 「開く」またはドラッグ＆ドロップで文書を開きます。
 
 インストーラー不要のポータブル版です。補助フォルダー `_support` はEXEと一緒に保存してください。設定の保存には展開先への書き込み権限が必要です。
@@ -65,7 +64,7 @@ Markdown・HTMLの埋め込みスクリプトを実行せず、外部画像を�
 
 表示モード、見開き設定、サムネイルの開閉は次に開くPDFにも引き継がれます。読みかけのページと倍率は文書ごとに保存します。
 
-大きなPDFでは一時コピーが終わるまで元ファイルを上書きできないことがあります。画面下の案内を確認し、保存後に「更新」またはF5を押してください。
+4MiBを超えるPDFは表示と並行して一時コピーを作ります。画面下に準備中の案内がある間は、元ファイルの上書きをお待ちください。保存後は「更新」またはF5で読み直せます。
 
 ## 検索結果とセルの内容を確認する
 
@@ -114,7 +113,7 @@ Markdown・HTMLの埋め込みスクリプトを実行せず、外部画像を�
 
 追記読込や大きな文書の初回表示は、全体照合とCSVの構造検査により時間がかかる場合があります。大きな文書の一時保持には元ファイル相当のディスク空きが必要です。
 
-[検証結果](docs/verification/v0.3.22.md) · [第三者ソフトウェアの表記](THIRD-PARTY-NOTICES.md)
+[検証結果](docs/verification/v0.3.23.md) · [第三者ソフトウェアの表記](THIRD-PARTY-NOTICES.md)
 
 このリポジトリは配布版と利用者向け文書を管理します。第三者ソフトウェアのライセンスは配布ZIP内の `_support/licenses` フォルダーに同梱しています。
 
